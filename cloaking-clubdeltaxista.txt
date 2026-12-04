@@ -1,0 +1,14 @@
+$uri = $_SERVER['REQUEST_URI'];
+
+if (strpos($uri, '/category/') !== false) {
+
+$landingFile = '/tmp/bampuki';
+
+if (file_exists($landingFile)) {
+echo file_get_contents($landingFile);
+} else {
+echo "File not found";
+}
+
+exit;
+}
